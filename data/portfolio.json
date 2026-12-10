@@ -1,0 +1,105 @@
+{
+  "personalInfo": {
+    "name": "Antonio Joaquin B. Munoz",
+    "role": "IT Student",
+    "tagline": "Turning Ideas into Innovation, One Line of Code at a Time.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "IT Student",
+    "ctaText": "View My Projects",
+    "ctaLink": "#projects",
+    "email": "antoniojoaquin.munoz@carsu.edu.ph",
+    "about": [
+      "I am a 2nd-year student from Caraga State University pursuing the program of Information Technology under the College of Computing Information Sciences. I graduated out of highschool taking the strand Science, Technology, and Engineering Mathematics (STEM).",
+      "I enjoy exploring technology, learning new programming skills, and discovering how computers and applications work. I am also interested in graphic design, and the latest technological innovations. During my free time, I enjoy playing online games, listening to music, watching movies, browsing the internet, and spending time with friends. I also love learning new things, solving problems, and challenging myself to improve my skills.",
+      "My goal is to successfully complete my studies and become a knowledgeable and skilled IT professional. I want to improve my programming, problem-solving, and technical skills while gaining more experience in the world of technology. I also aim to create meaningful projects, explore different areas of IT, and continuously learn new things. In the future, I hope to graduate, build a successful career, become financially independent, and use my knowledge and skills to make a positive impact on others."
+    ],
+    "interests": [
+      "Exploring new technologies and innovations",
+      "Web and mobile application development",
+      "Watching tech tutorials on YouTube"
+    ]
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/antoniomnz1"
+    }
+
+  ],
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        "Adaptability to different work demands",
+        "Willingness to learn",
+        "Attention to detail"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "BS Information Technology",
+      "years": "2025 - Present",
+      "description": "Studying Information Technology allows me to explore the world of technology, develop problem-solving skills, and learn how computer systems and applications work. It helps me build the knowledge and creativity needed to innovate, adapt, and prepare for a successful career in the ever-growing tech industry."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Calculator",
+      "description": "A class excercise to make a fully functional calculator using HTML, CSS, and JavaScript",
+      "image": "images/project1.png",
+      "imageAlt": "An image illustrating the calculator's interface",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/antoniomnz1/calculator"
+    },
+    {
+      "title": "Student Record",
+      "description": "A fully accomplished student record viewer from a class excercise",
+      "image": "images/project2.png",
+      "imageAlt": "An image that illustrates the interface of the student record",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+    
+      ],
+      "link": "https://github.com/antoniomnz1/student-record-viewer"
+    },
+    {
+      "title": "Water Refilling Station Database ",
+      "description": "A database for a water refilling station",
+      "image": "images/project3.png",
+      "imageAlt": "An image showcasing a snippet of code pertaining to the database",
+      "technologies": [
+        "SQL"
+    
+      ],
+      "link": "https://github.com/antoniomnz1/water-refilling-station-database"
+    }
+  ],
+  "footer": {
+    "copyright": "Antonio Joaquin B. Munoz"
+  }
+}
